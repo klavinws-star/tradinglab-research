@@ -68,6 +68,10 @@
 
 ## Исследовательские тесты
 
+[Среда воспроизведения](docs/environment.md) · [Каталог сравнительных тестов](docs/catalog.md) · [Контроль публичного экспорта](scripts/check_public.py)
+
+Автоматические проверки: Python unit tests, тесты логики терминала и проверка разрешённого списка публикуемых файлов.
+
 ```bash
 python -m pip install -r requirements.txt
 cd research
