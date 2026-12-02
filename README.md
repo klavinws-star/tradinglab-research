@@ -9,6 +9,12 @@
 
 **Python · 27 offline tests · Research only**
 
+## Интерактивная демонстрация
+
+[Открыть Research Terminal](https://klavinws-star.github.io/tradinglab-research/) · [Исходники дашборда](docs/index.html)
+
+Три раздела: обзор комиссий, сравнение десяти стратегий и контроль качества. Данные исторические, интерфейс не требует подключения к бирже. Для локального запуска откройте docs/index.html в браузере.
+
 ## Архитектура
 
 ![Исследовательский конвейер](assets/architecture.svg)
