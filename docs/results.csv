@@ -1,0 +1,4 @@
+scenario,start,end_exclusive,fee_per_side_pct,pairs,trades,return_pct,balance_drawdown_pct,status
+wide_base,2026-06-01,2026-11-29,0.15,40,65,10.52,1.70,lookahead_flagged
+wide_stress,2026-06-01,2026-11-29,0.30,40,61,6.01,3.39,lookahead_flagged
+wide_stress,2026-06-01,2026-11-29,0.60,40,57,1.02,6.69,lookahead_flagged
